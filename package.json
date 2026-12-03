@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "gltf-validator": "2.0.0-dev.3.10",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@google/model-viewer": "4.4.0",
