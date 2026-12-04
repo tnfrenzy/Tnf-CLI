@@ -1,0 +1,10 @@
+{
+  "_comment": "Tệp thuộc tòa Cổng API: KHÔNG đưa lên GitHub (AGENTS.md, quy tắc 9). publish:snapshot loại chúng khỏi bản công khai; privacy:scan --snapshot báo lỗi nếu còn. Thêm tệp mới của Cổng API vào đây.",
+  "paths": [
+    "docs/API-NHAN-VIEN-AO.md",
+    "fixtures/mock-platform-api.mjs"
+  ],
+  "namePatterns": [
+    "(^|/)connections\\.json(\\..*)?$"
+  ]
+}
