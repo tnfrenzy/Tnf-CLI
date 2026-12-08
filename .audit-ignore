@@ -1,0 +1,2 @@
+# Vendored minified third-party library (not ours to edit); its innerHTML uses are internal to Pannellum.
+tools/workshop3d/vendor/**
