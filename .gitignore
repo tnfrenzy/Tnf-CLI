@@ -1,0 +1,24 @@
+node_modules/
+dist/
+ui/dist/
+data/
+*.log
+.claude/launch.json
+build/
+fixtures/workshop3d/**/.count-*
+docs/screens/
+.privacy-denylist
+.publish-config.json
+
+__pycache__/
+*.pyc
+
+# Tòa Cổng API: địa chỉ/token của kết nối (AGENTS.md, quy tắc 9)
+connections.json*
+**/connections.json*
+
+# Tệp nhạy cảm (Rà Repo, 2026-11-30)
+.env
+.env.local
+*.pem
+*.key
